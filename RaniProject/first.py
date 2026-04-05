@@ -1,0 +1,8 @@
+# # print("Hello Rani \n " + "hello ruby \n ")
+# girl = input("what is your name? \n ")
+# print(f"{girl} your name is beautiful")
+# print("your name is beautiful  " + girl)
+print("welcome to the brand name generator ")
+city = input("what is your city name \n")
+pet = input("what is your pet name \n")
+print("your brand name mey be " + city + " " + pet )
